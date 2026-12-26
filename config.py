@@ -4,5 +4,5 @@ APP_TITLE = "AI 讀書卡片辨識產生器"
 MODEL = "openai/gpt-oss-20b"
 MAX_INPUT_CHARS = 1000
 CARD_COUNT = 3
-LEVELS = ["基礎", "進階", "困難", "天堂", "地域"]
+LEVELS = ["基礎", "進階", "困難", "天堂", "地域", "人間"]
 
